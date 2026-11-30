@@ -1,3 +1,5 @@
+![cover page](https://github.com/ojigwejoyonyii/coffee-shop-sales-analysis/blob/main/Image/Cover_page.jpg)
+
 # 🍵 Coffee Shop Sales Analysis 
 
 An end-to-end Coffee Shop Sales Analysis project using Power Query for data cleaning and transformation, and Power BI for data analysis and interactive dashboard development. Exploring sales trends across products, store locations, and time.
