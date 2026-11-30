@@ -288,7 +288,9 @@ visit.
 branded items (\$1,942 versus \$5,457--\$6,208). Astoria leads in tea
 and drinking chocolate, and Lower Manhattan leads in bakery and flavors.
 
-*IMAGE 1: Analysis of coffee shop store locations performance.*
+![image 1](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%201.PNG)
+
+**IMAGE 1: Analysis of coffee shop store locations performance.**
 
 ### 10.2 Weekday and Hourly Performance Analysis
 
@@ -312,7 +314,9 @@ of the week and hour of the day.
 Sales are very evenly distributed across the week. Monday is the
 strongest day and Saturday the weakest, a difference of only about 4.9%.
 
-*IMAGE 2: Analysis of weekday performance*
+![image 2](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%202.PNG)
+
+**IMAGE 2: Analysis of weekday performance**
 
 **Revenue by hour of the day**
 
@@ -333,7 +337,9 @@ Revenue then halves at 11 AM and stays flat at about \$40,000--\$42,000
 per hour through to 5 PM, before tapering off in the evening. The 8 PM
 hour contributes just 0.42% of revenue.
 
-*IMAGE 3: Analysis of performance of hours of the day*
+![image 3](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%203.PNG) 
+
+**IMAGE 3: Analysis of performance of hours of the day**
 
 ### Product-Type Analysis
 
@@ -355,7 +361,9 @@ Coffee and tea together generate 66.7% of revenue. Adding bakery and
 drinking chocolate brings the four core categories to 88.9%. The
 remaining five categories contribute 11.1% combined.
 
-*IMAGE 4: Analysis of product category performance.*
+![image 4](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%204.PNG) 
+
+**IMAGE 4: Analysis of product category performance.**
 
 ### 10.4 Yearly Sales Analysis
 
@@ -392,7 +400,9 @@ February (\$2,719) was slightly above January (\$2,635). The growth is
 broad-based: all three stores grew in each month from March to June, and
 Hell's Kitchen led in every month.
 
-*IMAGE 5: Analysis of monthly performance.*
+![image 5](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%205.PNG)
+
+**IMAGE 5: Analysis of monthly performance.**
 
 ---
 
@@ -413,7 +423,9 @@ column).
 
 - Branding: a header banner, with a consistent color scheme.
 
-*IMAGE 6: Coffee shop sales performance dashboard.*
+![image 6](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%206.PNG)
+
+**IMAGE 6: Coffee shop sales performance dashboard.**
 
 ## 🔦 Key Findings and Insights
 
