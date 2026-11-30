@@ -505,7 +505,7 @@ Query and must be refreshed manually when new data is added.
 
 ---
 
-##  🛠️ Tools
+##  🔧 Tools
 
   | Tools | Features/Functions |
 |---|---|
