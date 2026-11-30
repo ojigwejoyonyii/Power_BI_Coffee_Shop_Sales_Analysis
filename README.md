@@ -204,7 +204,7 @@ in a column.
 | Number of product category |	DAX: Number of product category= distinctcount(`sales_data` product category)	| Number of product category in the data set e.g. coffee, tea etc.|
 |Number of locations | DAX: Number of location = distinctcount(`sales_data` store_Id)	| Number of store locations contained in the data set|
 
-### ✔️ Validation
+###  📌 Validation
 
 After cleaning, the following checks were run against the final data:
 
@@ -505,7 +505,7 @@ Query and must be refreshed manually when new data is added.
 
 ---
 
-## ⛏️ Tools
+##  🛠️ Tools
 
   | Tools | Features/Functions |
 |---|---|
